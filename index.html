@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>THE HOLLOW SIGNAL</title>
+<meta name="theme-color" content="#05070f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="screen" aria-label="THE HOLLOW SIGNAL"></canvas>
+
+  <div id="bars" aria-hidden="true"><i></i><i></i></div>
+  <div id="fade"></div>
+  <div id="card" hidden></div>
+
+  <div id="hud" hidden>
+    <button id="btnPause" class="round" aria-label="إيقاف مؤقت"></button>
+    <div id="objective"></div>
+    <div id="prompt" hidden><b>PRESS E TO INTERACT</b><span></span></div>
+    <div id="dock">
+      <button data-act="radio" aria-label="الراديو"><i></i><small>R</small></button>
+      <button data-act="light" aria-label="المصباح"><i></i><small>F</small></button>
+      <button data-act="bag" aria-label="الحقيبة"><i></i><small>I</small></button>
+      <button data-act="docs" aria-label="الأدلة"><i></i><small>J</small><em id="docCount"></em></button>
+    </div>
+    <div id="stick"><div></div></div>
+    <div id="pads">
+      <button id="padCrouch" aria-label="انحناء">▼</button>
+      <button id="padUse" aria-label="تفاعل">E</button>
+      <button id="padJump" aria-label="قفز">▲</button>
+    </div>
+  </div>
+
+  <div id="toast" hidden><i></i><div><b></b><span></span></div></div>
+  <div id="dialog" hidden><b></b><p class="en" dir="ltr"></p><p class="ar"></p><small>اضغط للمتابعة</small></div>
+  <div id="modal" hidden><div id="sheet"></div></div>
+  <div id="title" hidden></div>
+  <div id="rotate"><div class="phone"></div><p>اقلب الهاتف بالعرض</p><button id="btnFull">ملء الشاشة</button><button id="btnAnyway">العب هكذا</button></div>
+</div>
+<script src="audio.js"></script>
+<script src="ui.js"></script>
+<script src="props.js"></script>
+<script src="game.js"></script>
+<script src="stage1.js"></script>
+<script src="stage2.js"></script>
+<script>Game.boot();</script>
+</body>
+</html>
